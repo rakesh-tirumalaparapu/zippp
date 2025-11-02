@@ -1,0 +1,203 @@
+
+.navbar-sc {
+  background: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-bottom: 1px solid #e9ecef;
+  padding: 0.45rem 0; 
+}
+.navbar-sc .navbar-brand {
+  font-weight: 600;
+  color: var(--sc-text);
+  text-decoration: none;
+}
+.navbar-sc .navbar-brand img {
+  height: 65px; 
+  width: auto;
+  margin-right: 0.5rem;
+}
+.sc-logo {
+  height: 65px !important; 
+  width: auto;
+  object-fit: contain;
+}
+.navbar-sc .nav-link {
+  padding: 0.5rem 1rem;
+  color: var(--sc-text-light);
+  font-weight: 500;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+  border-radius: 6px;
+  margin: 0 0.25rem;
+  background: transparent !important;
+}
+.navbar-sc .nav-link:hover {
+  color: var(--sc-blue) !important;
+  background: transparent !important;
+}
+.navbar-sc .nav-link.active {
+  color: var(--sc-blue) !important;
+  background: transparent !important; 
+  font-weight: 600;
+  border-bottom: 2px solid var(--sc-blue) !important;
+}
+.navbar-sc .nav-link.active,
+.navbar-sc .nav-link.active:focus,
+.navbar-sc .nav-link.active:visited,
+.navbar-sc .nav-link.active:active {
+  color: var(--sc-blue) !important;
+  background: transparent !important;
+  border-bottom-color: var(--sc-blue) !important;
+  outline: none !important;
+  text-decoration: none;
+}
+.navbar-sc .nav-link.active.text-success,
+.navbar-sc .nav-link.text-success.active {
+  color: var(--sc-blue) !important;
+}
+.navbar-sc .nav-link.active i { color: inherit !important; }
+.navbar-sc .nav-link,
+.navbar-sc .nav-link:hover,
+.navbar-sc .nav-link:focus,
+.navbar-sc .nav-link:active {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.navbar-actions .nav-link {
+  padding: 0.5rem;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.navbar-actions .nav-link:hover {
+  background: none;
+  transform: scale(1.05);
+}
+.navbar-actions .profile-menu {
+  display: flex;
+  align-items: center;
+}
+.nav-link i.bi-bell {
+  transition: all 0.2s ease;
+}
+.nav-link:hover i.bi-bell {
+  color: var(--sc-blue) !important;
+  transform: scale(1.05);
+  background: none;
+}
+.profile-menu {
+  position: relative;
+}
+.profile-icon-btn {
+  border: none !important;
+  background: none !important;
+  padding: 0;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.profile-icon-btn:hover {
+  transform: scale(1.05);
+}
+.profile-avatar {
+  width: 34px;  
+  height: 34px;
+  background: linear-gradient(135deg, #0070ba, #004d7a);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+.profile-icon-btn:hover .profile-avatar {
+  background: linear-gradient(135deg, #004d7a, #003d5c);
+  box-shadow: 0 2px 8px rgba(0, 112, 186, 0.3);
+}
+.profile-dropdown {
+  min-width: 200px; 
+  right: 0; 
+  left: auto; 
+  top: calc(100% + 8px); 
+  margin-right: 0;
+  border: 1px solid var(--sc-border);
+  box-shadow: var(--shadow-medium);
+  border-radius: 12px;
+  padding: 0.5rem 0; 
+  overflow: hidden;
+  z-index: 1051; 
+  animation: sc-dropdown-in 140ms ease-out;
+  max-width: min(280px, 90vw); 
+  max-height: min(70vh, 480px); 
+  overflow-y: auto; 
+}
+.profile-header {
+  padding: 0.6rem;
+  background: linear-gradient(135deg, #0070ba, #004d7a);
+  color: white;
+}
+.profile-info {
+  text-align: center;
+}
+.profile-name {
+  font-weight: 600;
+  font-size: 0.85rem;
+  margin-bottom: 0.2rem;
+}
+.profile-role {
+  font-size: 0.7rem;
+  opacity: 0.9;
+}
+.logout-btn {
+  color: var(--sc-text-light) !important;
+  transition: all 0.2s ease;
+  padding: 0.75rem 1rem; 
+  border: none;
+  background: none;
+  width: 100%;
+  text-align: left;
+  font-size: 0.9rem; 
+  font-weight: 500; 
+  cursor: pointer !important; 
+  border-radius: 6px; 
+  margin: 0.25rem; 
+}
+.logout-btn:hover,
+.logout-btn:focus,
+.logout-btn:active {
+  cursor: pointer !important;
+}
+.logout-btn:hover {
+  background: rgba(220, 53, 69, 0.15) !important; 
+  color: #dc3545 !important;
+  transform: translateX(2px); 
+  box-shadow: 0 2px 4px rgba(220, 53, 69, 0.2); 
+}
+.logout-btn:active {
+  background: rgba(220, 53, 69, 0.2) !important;
+  transform: translateX(1px);
+  box-shadow: 0 1px 2px rgba(220, 53, 69, 0.3);
+}
+.dropdown-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1040;
+  background: transparent; 
+}
+@keyframes sc-dropdown-in {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.profile-menu { position: relative; }
